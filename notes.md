@@ -1,4 +1,4 @@
-# Taskboard: how the app runs
+# Taskboard: how it runs (version A)
 
 ## Requirements
 - Language: Python (3.9.6 on my Mac; the container will choose its own version)
