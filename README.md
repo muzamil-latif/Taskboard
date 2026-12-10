@@ -1,7 +1,7 @@
 # Taskboard: practice app for your DevOps pipeline
 
 A to-do list web app. The app is done; **you write everything around it**:
-Dockerfile, Compose file, GitHub Actions, Kubernetes YAML, Helm, Terraform, Argo CD, monitoring.
+Dockerfile, Compose file, GitHub Actions, Kubernetes YAML, Helm, Terraform, Argo CD, monitoring. Testing core troubleshooting 
 
 ## What's inside
 
