@@ -59,3 +59,4 @@ Quick local database for your first test, before you write the Compose file:
 4. Where should the DB password live in Compose, in Kubernetes, and in AWS?
 5. What do you lose if the Postgres container is deleted? How do you keep the data?
 ## Built as a DevOps practice project
+test121 
