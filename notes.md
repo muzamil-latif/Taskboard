@@ -32,3 +32,4 @@
 - Deleting a container deletes its data, so a volume is needed to keep it
 - Stopped database: `/health` stays 200, `/ready` returns 503
 - If you replace the database under a running app, restart the app
+git commit -m "Add git notes"
