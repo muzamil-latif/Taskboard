@@ -33,3 +33,17 @@
 - Stopped database: `/health` stays 200, `/ready` returns 503
 - If you replace the database under a running app, restart the app
 git commit -m "Add git notes"
+## Parked: ECR push
+
+Failed with: Not authorized to perform sts:AssumeRoleWithWebIdentity. AWS role, provider and ECR repo exist. Retry in the Terraform weeks.
+
+Steps removed from ci.yml (add back after `Run Trivy`, inside the `build` job):
+
+```yaml
+- name: configure AWS credentials
+  if: github.ref == 'refs/heads/main'
+  uses: aws-actions/configure-aws-credentials@v4
+  with:
+    role-to-assume: arn:aws:iam::077024820643:role/github-actions-ecr
+    aws-region: ap-south-1
+```
