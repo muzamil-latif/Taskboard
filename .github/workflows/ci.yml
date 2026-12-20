@@ -6,6 +6,10 @@ on:
   pull_request:
     branches:
       - main
+permissions:
+  id-token: write
+  contents: read
+
 jobs:
     test:
         runs-on: ubuntu-latest
@@ -35,5 +39,10 @@ jobs:
                 ignore-unfixed: true 
                 vuln-type: 'os,library'
                 severity: 'CRITICAL,HIGH'
-
+            - name: configure AWS credentials
+              if: github.ref == 'refs/heads/main'
+              uses: aws-actions/configure-aws-credentials@v4
+              with:
+                role-to-assume: arn:aws:iam::077024820643:role/github-actions-ecr
+                aws-region: ap-south-1
               
