@@ -38,11 +38,4 @@ jobs:
                 exit-code: '1'
                 ignore-unfixed: true 
                 vuln-type: 'os,library'
-                severity: 'CRITICAL,HIGH'
-            - name: configure AWS credentials
-              if: github.ref == 'refs/heads/main'
-              uses: aws-actions/configure-aws-credentials@v4
-              with:
-                role-to-assume: arn:aws:iam::077024820643:role/github-actions-ecr
-                aws-region: ap-south-1
-              
+                severity: 'CRITICAL,HIGH'     
