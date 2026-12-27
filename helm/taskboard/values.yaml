@@ -1,0 +1,27 @@
+replicaCount: 3
+
+image:
+  repository: taskboard
+  tag: k8s
+
+containerPort: 8080
+
+db:
+  host: db
+  port: "5432"
+  secretName: db-credentials
+  secretKey: password
+
+postgres:
+  image: postgres:16
+  user: taskboard
+  database: taskboard
+  storage: 1Gi
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 256Mi

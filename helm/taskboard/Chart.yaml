@@ -1,0 +1,6 @@
+apiVersion: v2
+name: taskboard
+description: Taskboard app and its Postgres database
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
